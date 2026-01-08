@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sonrisa Perfecta - Clínica Dental</title>
+  <style>
+    /* ==== Estilos básicos ==== */
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { line-height: 1.6; color: #333; }
+    a { text-decoration: none; color: inherit; }
+
+    /* ==== Colores ==== */
+    :root {
+      --primary: #0077c2; /* azul principal */
+      --secondary: #f5f5f5; /* fondo */
+      --button: #00bfa5; /* botón verde */
+    }
+
+    /* ==== Contenedores ==== */
+    section { padding: 60px 20px; }
+    .container { max-width: 1100px; margin: 0 auto; }
+
+    /* ==== Hero ==== */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1588776814546-1c5ecb35b052?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTMyMnwwfDF8c2VhcmNofDJ8fGRlbnRhbCUyMGNsaW5pY3xlbnwwfHx8fDE2OTkxMDM5MzB8MA&ixlib=rb-4.0.3&q=80&w=1080') no-repeat center center/cover;
+      color: white;
+      text-align: center;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .hero h1 { font-size: 3rem; margin-bottom: 20px; }
+    .hero p { font-size: 1.2rem; margin-bottom: 30px; }
+    .hero a {
+      background: var(--button);
+      color: white;
+      padding: 15px 30px;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    /* ==== Sobre nosotros ==== */
+    .about { background: var(--secondary); text-align: center; }
+    .about img { width: 200px; border-radius: 50%; margin-bottom: 20px; }
+    .about h2 { margin-bottom: 20px; color: var(--primary); }
+    .about p { max-width: 700px; margin: 0 auto; }
+
+    /* ==== Servicios ==== */
+    .services { text-align: center; }
+    .services h2 { margin-bottom: 40px; color: var(--primary); }
+    .service-items { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
+    .service-item {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      width: 200px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .service-item h3 { margin-bottom: 10px; color: var(--primary); }
+
+    /* ==== Contacto ==== */
+    .contact { background: var(--secondary); text-align: center; }
+    .contact h2 { margin-bottom: 20px; color: var(--primary); }
+    .contact p { margin-bottom: 10px; }
+    .contact a { color: var(--button); font-weight: bold; }
+
+    /* ==== Footer ==== */
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* ==== Responsive ==== */
+    @media(max-width:768px){
+      .service-items { flex-direction: column; align-items: center; }
+      .hero h1 { font-size: 2.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Sonrisa Perfecta</h1>
+    <p>Tu salud dental en manos expertas</p>
+    <a href="#contact">Reserva tu cita</a>
+  </section>
+
+  <!-- Sobre nosotros -->
+  <section class="about" id="about">
+    <div class="container">
+      <img src="https://images.unsplash.com/photo-1606813903384-0fdb1e8d8cb3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTMyMnwwfDF8c2VhcmNofDN8fGRlbnRhbCUyMHRlYW18ZW58MHx8fHwxNjk5MTA0MDUyfDA&ixlib=rb-4.0.3&q=80&w=400" alt="Equipo Dental">
+      <h2>Sobre nosotros</h2>
+      <p>En Sonrisa Perfecta contamos con un equipo de odontólogos especializados en cuidar tu sonrisa, usando la última tecnología y un trato cercano y profesional.</p>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section class="services" id="services">
+    <div class="container">
+      <h2>Servicios</h2>
+      <div class="service-items">
+        <div class="service-item">
+          <h3>Limpieza dental</h3>
+          <p>Manten tu sonrisa limpia y saludable con nuestra limpieza profesional.</p>
+        </div>
+        <div class="service-item">
+          <h3>Ortodoncia</h3>
+          <p>Corrige la posición de tus dientes con nuestros tratamientos de ortodoncia.</p>
+        </div>
+        <div class="service-item">
+          <h3>Implantes</h3>
+          <p>Recupera dientes perdidos de manera segura y duradera.</p>
+        </div>
+        <div class="service-item">
+          <h3>Blanqueamiento</h3>
+          <p>Haz que tu sonrisa brille con nuestros tratamientos de blanqueamiento.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2>Contacto</h2>
+      <p>Teléfono / WhatsApp: <a href="https://wa.me/34600123456" target="_blank">+34 600 123 456</a></p>
+      <p>Dirección: Calle Ficticia, 12, Madrid</p>
+      <p><a href="https://goo.gl/maps/8tFzJdP1K5x8" target="_blank">Ver en Google Maps</a></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Sonrisa Perfecta. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
+
